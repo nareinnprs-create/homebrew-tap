@@ -11,7 +11,7 @@ class Opencode < Formula
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/nareinnprs-create/coderrupee/releases/download/v0.0.0-dev-202611301151/coderrupee-darwin-x64.zip"
+      url "https://github.com/nareinnprs-create/coderrupee/releases/download/v0.0.0-dev-202611301707/coderrupee-darwin-x64.zip"
       sha256 ""
 
       def install
@@ -19,7 +19,7 @@ class Opencode < Formula
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/nareinnprs-create/coderrupee/releases/download/v0.0.0-dev-202611301151/coderrupee-darwin-arm64.zip"
+      url "https://github.com/nareinnprs-create/coderrupee/releases/download/v0.0.0-dev-202611301707/coderrupee-darwin-arm64.zip"
       sha256 ""
 
       def install
@@ -30,14 +30,14 @@ class Opencode < Formula
 
   on_linux do
     if Hardware::CPU.intel? and Hardware::CPU.is_64_bit?
-      url "https://github.com/nareinnprs-create/coderrupee/releases/download/v0.0.0-dev-202611301151/coderrupee-linux-x64.tar.gz"
+      url "https://github.com/nareinnprs-create/coderrupee/releases/download/v0.0.0-dev-202611301707/coderrupee-linux-x64.tar.gz"
       sha256 ""
       def install
         bin.install "coderrupee"
       end
     end
     if Hardware::CPU.arm? and Hardware::CPU.is_64_bit?
-      url "https://github.com/nareinnprs-create/coderrupee/releases/download/v0.0.0-dev-202611301151/coderrupee-linux-arm64.tar.gz"
+      url "https://github.com/nareinnprs-create/coderrupee/releases/download/v0.0.0-dev-202611301707/coderrupee-linux-arm64.tar.gz"
       sha256 ""
       def install
         bin.install "coderrupee"
