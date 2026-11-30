@@ -5,22 +5,22 @@
 class Opencode < Formula
   desc "The AI coding agent built for the terminal."
   homepage "https://github.com/nareinnprs-create/coderrupee"
-  version "1.2.4"
+  version "0.0.0"
 
   depends_on "ripgrep"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/nareinnprs-create/coderrupee/releases/download/v1.2.4/coderrupee-darwin-x64.zip"
-      sha256 "694c72b061c704c0aa349fe3cdd96829c875032d2e254253de45da8322f2a3be"
+      url "https://github.com/nareinnprs-create/coderrupee/releases/download/v0.0.0-dev-202611301111/coderrupee-darwin-x64.zip"
+      sha256 ""
 
       def install
         bin.install "coderrupee"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/nareinnprs-create/coderrupee/releases/download/v1.2.4/coderrupee-darwin-arm64.zip"
-      sha256 "b1ce143708fd6d19112a6acf69b2b0e312ed2151ffcee782e5e55d6b9d0a09c3"
+      url "https://github.com/nareinnprs-create/coderrupee/releases/download/v0.0.0-dev-202611301111/coderrupee-darwin-arm64.zip"
+      sha256 ""
 
       def install
         bin.install "coderrupee"
@@ -30,15 +30,15 @@ class Opencode < Formula
 
   on_linux do
     if Hardware::CPU.intel? and Hardware::CPU.is_64_bit?
-      url "https://github.com/nareinnprs-create/coderrupee/releases/download/v1.2.4/coderrupee-linux-x64.tar.gz"
-      sha256 "e8299fc925a64aa9343753c538130417ed90d9504525196cbe3683473eebd8c2"
+      url "https://github.com/nareinnprs-create/coderrupee/releases/download/v0.0.0-dev-202611301111/coderrupee-linux-x64.tar.gz"
+      sha256 ""
       def install
         bin.install "coderrupee"
       end
     end
     if Hardware::CPU.arm? and Hardware::CPU.is_64_bit?
-      url "https://github.com/nareinnprs-create/coderrupee/releases/download/v1.2.4/coderrupee-linux-arm64.tar.gz"
-      sha256 "9740f70a51e1d73f82e27d8eda8cdb03ad6bb36a035c95185c437582c5271531"
+      url "https://github.com/nareinnprs-create/coderrupee/releases/download/v0.0.0-dev-202611301111/coderrupee-linux-arm64.tar.gz"
+      sha256 ""
       def install
         bin.install "coderrupee"
       end
