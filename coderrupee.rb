@@ -12,7 +12,7 @@ class Coderrupee < Formula
   on_macos do
     if Hardware::CPU.intel?
       url "https://github.com/nareinnprs-create/coderrupee/releases/download/v2.6.7/coderrupee-darwin-x64.zip"
-      sha256 "04403b59b6298ba769e8ccacf214fa3e00865d1981ebb805c74c8a24f85d3656"
+      sha256 "7db22a4bc508eb45345d46f975ebe39cbe76cdc43337a7292a99613de82feb50"
 
       def install
         bin.install "coderrupee"
@@ -20,7 +20,7 @@ class Coderrupee < Formula
     end
     if Hardware::CPU.arm?
       url "https://github.com/nareinnprs-create/coderrupee/releases/download/v2.6.7/coderrupee-darwin-arm64.zip"
-      sha256 "e72a52e0b2f5ba704733de8b47c4e467226541dc4149db263e9d525145af2d40"
+      sha256 "22779c12f3d8b6c93a4180f5b2c8f64b2443365ff44e3ceb5ab13ea4db90f48d"
 
       def install
         bin.install "coderrupee"
